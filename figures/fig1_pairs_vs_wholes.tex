@@ -1,0 +1,58 @@
+% Figure 1: pairs versus wholes
+\documentclass[10pt,border=2pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[card, draw=rust] (247,214) rectangle (603,716);
+\draw[card, draw=navy] (634,214) rectangle (989,716);
+\draw[card, draw=navy] (1020,214) rectangle (1376,716);
+\node[text=rust] at (425,239) {\footnotesize\bfseries (a) Four-fold cross};
+\node[text=navy] at (811,239) {\footnotesize\bfseries (b) Triangle $R_3$};
+\node[text=navy] at (1198,239) {\footnotesize\bfseries (c) Pentagon $R_5$};
+% (a)
+\draw[axis] (332,388) -- (518,388) (425,295) -- (425,480);
+\draw[vec] (425,388) -- (425,310);
+\draw[vec] (425,388) -- (425,466);
+\draw[vec, ochre] (425,388) -- (503,388);
+\draw[vec, ochre] (425,388) -- (347,388);
+\node[origin] at (425,388) {};
+\node[text=navy] at (425,278) {\footnotesize $i$};
+\node[text=navy] at (425,499) {\footnotesize $-i$};
+\node[text=ochre] at (533,388) {\footnotesize $1$};
+\node[text=ochre] at (307,386) {\footnotesize $-1$};
+\node at (425,553) {\scriptsize $\bigl(1+(-1)\bigr)+\bigl(i+(-i)\bigr)=0$};
+\node at (425,621) {\scriptsize two opposite pairs:\\[-1pt]\scriptsize each pair already vanishes};
+\node[text=rust] at (425,686) {\footnotesize\bfseries not minimal};
+% (b)
+\draw[axis] (668,376) -- (842,376) (746,287) -- (746,465);
+\draw[vec] (746,376) -- (819,376);
+\draw[vec] (746,376) -- (709.5,312.8);
+\draw[vec] (746,376) -- (709.5,439.2);
+\node[origin] at (746,376) {};
+\draw[edge] (856,402) -- (945,402);
+\draw[edge] (945,402) -- (900.5,325);
+\draw[edge] (900.5,325) -- (856,402);
+\node[dot] at (856,402) {};
+\node[grey] at (746,483) {\scriptsize spokes};
+\node[grey] at (900,485) {\scriptsize head to tail};
+\node at (811,555) {\scriptsize $1+\omega+\omega^2=0$};
+\node at (811,622) {\scriptsize no proper sub-sum vanishes:\\[-1pt]\scriptsize the zero belongs to the whole};
+\node[text=moss] at (811,686) {\footnotesize\bfseries minimal};
+% (c)
+\draw[axis] (1055,376) -- (1229,376) (1132,287) -- (1132,465);
+\foreach \a in {0,72,144,216,288}
+  \draw[vec] (1132,376) -- ++({73*cos(\a)},{-73*sin(\a)});
+\node[origin] at (1132,376) {};
+\draw[edge] (1254,431) -- ++(73,0) coordinate (p1);
+\draw[edge] (p1) -- ++({73*cos(72)},{-73*sin(72)}) coordinate (p2);
+\draw[edge] (p2) -- ++({73*cos(144)},{-73*sin(144)}) coordinate (p3);
+\draw[edge] (p3) -- ++({73*cos(216)},{-73*sin(216)}) coordinate (p4);
+\draw[edge] (p4) -- (1254,431);
+\node[dot] at (1254,431) {};
+\node[grey] at (1132,483) {\scriptsize spokes};
+\node[grey] at (1291,485) {\scriptsize head to tail};
+\node at (1198,554) {\scriptsize $1+\zeta+\zeta^2+\zeta^3+\zeta^4=0$};
+\node at (1198,623) {\scriptsize no term has its opposite\\[-1pt]\scriptsize in the sum};
+\node[text=moss] at (1198,686) {\footnotesize\bfseries minimal};
+\end{tikzpicture}
+\end{document}

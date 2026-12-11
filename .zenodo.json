@@ -1,0 +1,51 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Perfect Cancellation: Minimal Balance and the Threshold of Wholeness",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>This Ontological Bridge Essay reads five mathematical results about roots of unity as one study of perfect cancellation. Two concern sums of roots of unity that add up to exactly zero: two minimal vanishing sums of weight 17 that a conjectural classification had missed, with exact counts for weights 17 to 21, and a machine-checked proof that the 8260 minimal vanishing sums of weight 17 are all of them. Three concern the polytope spanned by the m-th roots of unity: it fails to be normal for odd m with at least three distinct primes divisible by 3 or by 385, then for every odd m with at least three distinct primes, and it is normal exactly when m has at most two distinct odd prime factors. Part A is the mathematical floor, and states only what those papers prove. Part B reads them through the rationalist account of zero given in The God Series: sufficient reason, the ontological zero, Euler's formula and the four-fold balance of positive, negative, real and imaginary. Part B is synthesis. It is argued, not proved, and none of it follows from the theorems.</p>",
+  "keywords": [
+    "roots of unity",
+    "vanishing sums",
+    "cyclotomic polytopes",
+    "normality",
+    "Lean 4",
+    "ontological bridge",
+    "Principle of Sufficient Reason"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/perfect-cancellation-bridge",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24562183",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.24663507",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.24940663",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.24962130",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.24963996",
+      "relation": "cites"
+    }
+  ]
+}

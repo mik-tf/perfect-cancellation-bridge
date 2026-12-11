@@ -1,0 +1,50 @@
+% Figure 3 in the text: the four-fold ledger inside a minimal sum
+\documentclass[10pt,border=2pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[card, draw=navy] (240,1172) rectangle (703,1636);
+\draw[card, draw=moss] (734,1172) rectangle (1383,1636);
+\node[text=navy] at (471,1198) {\footnotesize\bfseries $R_5$ and its shadows on the axes};
+\node[text=moss] at (1058,1198) {\footnotesize\bfseries Four-fold ledger of $R_5$};
+% left: pentagon of spokes, radius 147 about (471.5,1404)
+\draw[axis] (278,1404) -- (665,1404) (471.5,1226) -- (471.5,1582);
+\foreach \a/\n in {0/A,72/B,144/C,216/D,288/E}
+  \coordinate (\n) at ({471.5+147*cos(\a)},{1404-147*sin(\a)});
+\draw[black!45, line width=0.7pt, dashed] (B) -- (E) (C) -- (D);
+\foreach \n in {A,B,C,D,E} \draw[vec] (471.5,1404) -- (\n);
+\node[dot] at ({471.5+147*cos(72)},1404) {};
+\node[dot] at ({471.5+147*cos(144)},1404) {};
+\node[origin] at (471.5,1404) {};
+\node at (618,1383) {\scriptsize $1$};
+\node at (532,1245) {\scriptsize $\zeta$};
+\node at (331,1297) {\scriptsize $\zeta^2$};
+\node at (331,1512) {\scriptsize $\zeta^3$};
+\node at (537,1565) {\scriptsize $\zeta^4$};
+\node[text=navy] at (292,1385) {\scriptsize $\cos144^\circ$};
+\node[text=ochre] at (571,1428) {\scriptsize $\cos72^\circ$};
+% right: bars, one unit = 151 px, centre x = 1058.5
+\node at (1058,1251) {\scriptsize\bfseries real parts};
+\foreach \a/\b/\l in {814/936.5/0.809,936.5/1058.5/0.809}
+  { \draw[fill=softblue, draw=navy, line width=0.5pt] (\a,1277) rectangle (\b,1308);
+    \node[text=white] at ({(\a+\b)/2},1292.5) {\tiny \l}; }
+\foreach \a/\b/\l in {1058.5/1209.5/1,1209.5/1256/.309,1256/1303/.309}
+  { \draw[fill=softorange, draw=ochre, line width=0.5pt] (\a,1277) rectangle (\b,1308);
+    \node[text=brown] at ({(\a+\b)/2},1292.5) {\tiny \l}; }
+\draw[black!90, line width=1.1pt] (1058.5,1267) -- (1058.5,1318);
+\node[text=navy] at (937,1330) {\scriptsize $-x$:\ \ $2\cos144^\circ=-\varphi$};
+\node[text=brown] at (1181,1330) {\scriptsize $+x$:\ \ $1+2\cos72^\circ=\varphi$};
+\node at (1058,1386) {\scriptsize\bfseries imaginary parts};
+\foreach \a/\b/\l in {827/915.5/.588,915.5/1058.5/0.951}
+  { \draw[fill=softblue, draw=navy, line width=0.5pt] (\a,1412) rectangle (\b,1443);
+    \node[text=white] at ({(\a+\b)/2},1427.5) {\tiny \l}; }
+\foreach \a/\b/\l in {1058.5/1202/0.951,1202/1290.5/.588}
+  { \draw[fill=softorange, draw=ochre, line width=0.5pt] (\a,1412) rectangle (\b,1443);
+    \node[text=brown] at ({(\a+\b)/2},1427.5) {\tiny \l}; }
+\draw[black!90, line width=1.1pt] (1058.5,1402) -- (1058.5,1453);
+\node[text=navy] at (942,1466) {\scriptsize $-iy$:\ \ $\zeta^3,\zeta^4$};
+\node[text=brown] at (1174,1466) {\scriptsize $+iy$:\ \ $\zeta,\zeta^2$};
+\node at (1058,1546) {\scriptsize no single term is cancelled by its opposite,\\[-1pt]\scriptsize yet each axis balances exactly at $0$};
+\node[grey] at (1058,1605) {\tiny $\varphi=(1+\sqrt5)/2\approx1.618$};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,45 @@
+% Figure 2 in the text: the normality threshold
+\documentclass[10pt,border=2pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\node[grey] at (788,231) {\footnotesize\itshape number of distinct odd prime factors of $m$};
+\draw[-{Stealth[length=6pt]}, black!55, line width=0.9pt] (262,313) -- (1361,313);
+\foreach \x/\l in {355/0,479/1,603/2,881/3,1066/4} {
+  \draw[black!55, line width=0.6pt] (\x,304) -- (\x,323);
+  \node at (\x,288) {\footnotesize $\l$};
+}
+\node at (1265,288) {\footnotesize $\cdots$};
+\draw[moss, line width=1.2pt, dashed] (726,271) -- (726,346);
+\node[text=moss] at (726,359) {\scriptsize\bfseries threshold};
+\draw[card, draw=moss] (262,383) rectangle (696,863);
+\draw[card, draw=rust] (757,383) rectangle (1361,863);
+% left card
+\node[text=moss] at (479,416) {\footnotesize\bfseries at most two odd primes};
+\node[text=moss] at (479,456) {\footnotesize $C_m$ is normal};
+\foreach \y/\m/\f in {518/{m=8}/{no odd prime},563/{m=9,\ 12}/{one: $3$},610/{m=15}/{two: $3,5$},657/{m=45}/{two: $3,5$},703/{m=60}/{two: $3,5$}} {
+  \node[anchor=base west] at (303,\y+7) {\footnotesize $\m$};
+  \node[anchor=base west, grey] at (497,\y+7) {\footnotesize \f};
+}
+\node[grey] at (479,794) {\scriptsize every lattice point of $kC_m$ is a sum\\[-1pt]\scriptsize of $k$ lattice points of $C_m$\ \ [NCP]};
+% right card
+\node[text=rust] at (1059,416) {\footnotesize\bfseries three or more odd primes};
+\node[text=rust] at (1059,456) {\footnotesize $C_m$ is not normal};
+\node at (819,510) {\scriptsize $m$};
+\node at (947,510) {\scriptsize\bfseries factors};
+\node at (1093,510) {\scriptsize\bfseries [NN3]};
+\node at (1186,510) {\scriptsize\bfseries [NNO]};
+\node at (1278,510) {\scriptsize\bfseries [NCP]};
+\draw[black!35, line width=0.4pt] (781,531) -- (1336,531);
+\def\yes{\textcolor{rust}{\footnotesize$\checkmark$}}
+\def\no{\textcolor{black!35}{$\cdot$}}
+\foreach \y/\m/\f/\a/\b in {557/105/{3\cdot5\cdot7}/\yes/\yes,600/165/{3\cdot5\cdot11}/\yes/\yes,642/385/{5\cdot7\cdot11}/\yes/\yes,684/455/{5\cdot7\cdot13}/\no/\yes,727/210/{2\cdot3\cdot5\cdot7}/\no/\no,770/2310/{2\cdot3\cdot5\cdot7\cdot11}/\no/\no} {
+  \node at (819,\y) {\footnotesize $\m$};
+  \node at (947,\y) {\scriptsize $\f$};
+  \node at (1093,\y) {\a};
+  \node at (1186,\y) {\b};
+  \node at (1278,\y) {\yes};
+}
+\node[grey] at (1059,826) {\scriptsize $\checkmark$ : the case is covered by that paper's theorem};
+\end{tikzpicture}
+\end{document}
