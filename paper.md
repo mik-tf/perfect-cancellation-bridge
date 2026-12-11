@@ -2,7 +2,7 @@
 title: "Perfect Cancellation: Minimal Balance and the Threshold of Wholeness"
 description: "An ontological bridge essay on five proved results about roots of unity: the minimal vanishing sums of weights 17 to 21, the machine-checked completeness of weight 17, and the complete answer to which cyclotomic polytopes are normal."
 author: "Michaël Perreault"
-date: "2026-12-10"
+date: "2026-12-11"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -18,7 +18,7 @@ date_footer: "YYYY-MM-DD"
 header_title: "Perfect Cancellation: Minimal Balance and the Threshold of Wholeness"
 ---
 
-*Version 1.0, 2026-12-10. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-11. This text is licensed under CC BY 4.0.*
 
 **Abstract.** This Ontological Bridge Essay reads five mathematical results about roots of unity as one study of perfect cancellation. Two concern sums of roots of unity that add up to exactly zero: two minimal vanishing sums of weight 17 that a conjectural classification had missed, with exact counts for weights 17 to 21 [MT17], and a machine-checked proof that the 8260 minimal vanishing sums of weight 17 are all of them [W17]. Three concern the polytope spanned by the $m$-th roots of unity: it fails to be normal for odd $m$ with at least three distinct primes divisible by 3 or by 385 [NN3], then for every odd $m$ with at least three distinct primes [NNO], and it is normal exactly when $m$ has at most two distinct odd prime factors [NCP]. Part A is the mathematical floor, and states only what those papers prove. Part B reads them through the rationalist account of zero given in *The God Series* [GS]: sufficient reason, the ontological zero, Euler's formula and the four-fold balance of positive, negative, real and imaginary. Part B is synthesis. It is argued, not proved, and none of it follows from the theorems.
 

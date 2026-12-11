@@ -1,4 +1,4 @@
-# Public tree of a paper release.
+# Public tree of a paper release. The release tool writes this file; edit the template, not the copy.
 __pycache__/
 *.pyc
 .venv/
